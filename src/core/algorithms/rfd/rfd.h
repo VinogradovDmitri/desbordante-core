@@ -7,10 +7,11 @@
 #include <vector>
 
 #include "core/config/tabular_data/input_table_type.h"
+#include "core/util/export.h"
 
 namespace algos::rfd {
 
-struct RFD {
+struct DESBORDANTE_EXPORT RFD {
     std::vector<std::size_t> lhs_indices;
     std::size_t rhs_index = 0;
     double support = 0.0;
